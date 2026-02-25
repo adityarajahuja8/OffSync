@@ -42,7 +42,7 @@
 ## 📁 Folder Structure
 
 ```
-zenithhr/
+offsync/
 ├── client/                       # React Frontend
 │   ├── src/
 │   │   ├── components/           # Reusable UI components
@@ -180,20 +180,6 @@ Open **http://localhost:5173** in your browser.
 
 ---
 
-## 📊 Grading Rubrics Coverage
-
-| Criteria | Marks | Implementation |
-|----------|-------|---------------|
-| Auth & Security | 20 | JWT + bcrypt + protected routes |
-| Role-Based Auth | 20 | 3 roles, middleware guards, route protection |
-| Frontend UI | 15 | Tailwind CSS + React Router + Context API |
-| Backend API | 15 | Express + middleware + validation |
-| Database Design | 10 | User + Leave models with refs |
-| Code Quality | 10 | MVC pattern, reusable components |
-| README | 5 | This document |
-| Bonus | 5 | Chart.js, toasts, skeletons, responsive |
-
----
 
 ## 📜 License
 
