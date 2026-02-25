@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: '/api',
+    baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000',
     headers: {
         'Content-Type': 'application/json',
     },
@@ -25,7 +25,6 @@ api.interceptors.response.use(
     (error) => {
         if (error.response?.status === 401) {
             const url = error.config?.url || '';
-            // Don't redirect for login/register — let the page handle the error toast
             if (!url.includes('/auth/login') && !url.includes('/auth/register')) {
                 localStorage.removeItem('offsync_token');
                 localStorage.removeItem('offsync_user');
