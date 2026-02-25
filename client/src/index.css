@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 dark:bg-navy-900 text-gray-800 dark:text-gray-100 font-sans;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-navy-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-surface-lighter rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-gray-500;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-zenith-600 hover:bg-zenith-700 text-white font-medium py-2.5 px-5 rounded-xl
+           transition-all duration-200 shadow-glow hover:shadow-lg active:scale-[0.98]
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-100 dark:bg-surface-light hover:bg-gray-200 dark:hover:bg-surface-lighter 
+           text-gray-700 dark:text-gray-200 font-medium py-2.5 px-5 rounded-xl
+           border border-gray-200 dark:border-surface-border transition-all duration-200
+           hover:border-gray-300 dark:hover:border-gray-600 active:scale-[0.98];
+  }
+
+  .btn-danger {
+    @apply bg-red-50 dark:bg-red-600/20 hover:bg-red-100 dark:hover:bg-red-600/40 
+           text-red-600 dark:text-red-400 font-medium py-2.5 px-5 rounded-xl
+           border border-red-200 dark:border-red-500/30 transition-all duration-200 active:scale-[0.98];
+  }
+
+  .btn-success {
+    @apply bg-emerald-50 dark:bg-emerald-600/20 hover:bg-emerald-100 dark:hover:bg-emerald-600/40 
+           text-emerald-600 dark:text-emerald-400 font-medium py-2.5 px-5 rounded-xl
+           border border-emerald-200 dark:border-emerald-500/30 transition-all duration-200 active:scale-[0.98];
+  }
+
+  .input-field {
+    @apply w-full bg-white dark:bg-navy-800 border border-gray-200 dark:border-surface-border rounded-xl px-4 py-3
+           text-gray-800 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 
+           focus:outline-none focus:border-zenith-500 focus:ring-1 focus:ring-zenith-500/50 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white dark:bg-surface rounded-2xl border border-gray-200 dark:border-surface-border p-6
+           shadow-card-light dark:shadow-card transition-all duration-300 hover:shadow-card-light-hover dark:hover:shadow-card-hover;
+  }
+
+  .card-glow {
+    @apply card hover:border-zenith-500/30 hover:shadow-glow;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .badge-pending {
+    @apply badge bg-amber-100 dark:bg-amber-500/20 text-amber-700 dark:text-amber-400 border border-amber-300 dark:border-amber-500/30;
+  }
+
+  .badge-approved {
+    @apply badge bg-emerald-100 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-500/30;
+  }
+
+  .badge-rejected {
+    @apply badge bg-red-100 dark:bg-red-500/20 text-red-700 dark:text-red-400 border border-red-300 dark:border-red-500/30;
+  }
+
+  .badge-role-admin {
+    @apply badge bg-violet-100 dark:bg-violet-500/20 text-violet-700 dark:text-violet-400 border border-violet-300 dark:border-violet-500/30;
+  }
+
+  .badge-role-manager {
+    @apply badge bg-cyan-100 dark:bg-cyan-500/20 text-cyan-700 dark:text-cyan-400 border border-cyan-300 dark:border-cyan-500/30;
+  }
+
+  .badge-role-employee {
+    @apply badge bg-zenith-100 dark:bg-zenith-500/20 text-zenith-700 dark:text-zenith-400 border border-zenith-300 dark:border-zenith-500/30;
+  }
+
+  .table-container {
+    @apply w-full overflow-x-auto rounded-2xl border border-gray-200 dark:border-surface-border;
+  }
+
+  .table-container table {
+    @apply w-full text-left;
+  }
+
+  .table-container thead {
+    @apply bg-gray-50 dark:bg-navy-800;
+  }
+
+  .table-container th {
+    @apply px-6 py-4 text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider;
+  }
+
+  .table-container td {
+    @apply px-6 py-4 text-sm text-gray-600 dark:text-gray-300 border-t border-gray-100 dark:border-surface-border;
+  }
+
+  .table-container tbody tr {
+    @apply hover:bg-gray-50 dark:hover:bg-surface-light/50 transition-colors;
+  }
+
+  .skeleton {
+    @apply animate-shimmer bg-gradient-to-r from-gray-200 dark:from-surface via-gray-100 dark:via-surface-light to-gray-200 dark:to-surface bg-[length:200%_100%] rounded-xl;
+  }
+}
