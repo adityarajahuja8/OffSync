@@ -1,4 +1,4 @@
-# ZenithHR – Employee Leave Management System
+# OffSync – Employee Leave Management System
 
 > A full-stack MERN Employee Leave Management System with JWT authentication, role-based access control, and a premium dark UI.
 
